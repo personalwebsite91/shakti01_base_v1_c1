@@ -1,0 +1,8 @@
+{
+  "name": "SHakti Web - Emergency Response",
+  "description": "A web-based emergency response system featuring hotword detection, auto-recording, and simulated emergency alerts.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
